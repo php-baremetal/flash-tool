@@ -14,6 +14,13 @@
   <a href="https://github.com/php-baremetal/flash-tool/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/php-baremetal/flash-tool?style=flat-square&color=475569"></a>
 </p>
 
+> [!CAUTION]
+> **This project is abandoned.** phpflash is no longer maintained and gets no fixes or new releases.
+> It has been replaced by **[phpbm](https://github.com/php-baremetal/phpbm)**, the new php-baremetal
+> orchestrator: a project is a Composer project, and phpbm installs the
+> [SDK](https://github.com/php-baremetal/php-esp32-sdk) and its toolchain, builds, flashes and monitors it.
+> Use phpbm for new projects and move existing ones to it.
+
 # phpflash
 
 The command-line front end for [php-esp32](https://github.com/php-baremetal/php-esp32): create,
